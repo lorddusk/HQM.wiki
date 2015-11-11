@@ -15,7 +15,7 @@ I hope this wiki is a help to people and I also hope that people will contribute
 
 # Contents
 ## Creating with HQM (Creators)
-* Quest Book - The Basics
+* [[Quest Book - The Basics|Creators | Quest Book The Basics]]
 * Quest Book - Creating Sets
 * Quest Book - Set Configuration
 * Quest Book - Creating Quests
