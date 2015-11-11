@@ -20,9 +20,7 @@ I hope this wiki is a help to people and I also hope that people will contribute
 * Quest Book - Set Configuration
 * Quest Book - Creating Quests
 * Quest Book - Quest Configuration
-
 * Lives - The Basics
-
 * Reward Bags - The Basics
 
 ***
@@ -31,6 +29,5 @@ I hope this wiki is a help to people and I also hope that people will contribute
 * Quest Book - Navigation
 * Quest Book - Partys/ Multiplayer
 * Quest Book - Completing Quests
-
 * Lives - The Basics
 * Reward Bags - The Basics
