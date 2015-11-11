@@ -6,7 +6,7 @@ Let's see if the users and fans of this mod can populate a wiki to explain all t
 
 # Intro
 
-So to start off with, Hardcore Questing Mode Mod (HQM) is a quest mod that facilitates the creation and play of minecraft with quest objectives.
+So to start off with, Hardcore Questing Mode Mod (HQM) is a quest mod that facilitates the creation and play of Minecraft with quest objectives.
 
 Use of shortened down words will be used but should be explained before using them, hence the use of (HQM) earlier.
 
@@ -24,6 +24,13 @@ I hope this wiki is a help to people and I also hope that people will contribute
 * Lives - The Basics
 
 * Reward Bags - The Basics
+
+***
+
 ## Using HQM
+* Quest Book - Navigation
+* Quest Book - Partys/ Multiplayer
+* Quest Book - Completing Quests
 
 * Lives - The Basics
+* Reward Bags - The Basics
