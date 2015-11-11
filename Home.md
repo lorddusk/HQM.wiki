@@ -14,7 +14,7 @@ I hope this wiki is a help to people and I also hope that people will contribute
 
 
 # Contents
-## Creating with HQM
+## Creating with HQM (Creators)
 * Quest Book - The Basics
 * Quest Book - Creating Sets
 * Quest Book - Set Configuration
@@ -25,7 +25,7 @@ I hope this wiki is a help to people and I also hope that people will contribute
 
 ***
 
-## Using HQM
+## Using HQM (Players)
 * Quest Book - Navigation
 * Quest Book - Partys/ Multiplayer
 * Quest Book - Completing Quests
